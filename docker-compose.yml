@@ -1,0 +1,10 @@
+services:
+  servicio-vision:
+    build: .
+    container_name: contenedor_yolo_vision
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env
